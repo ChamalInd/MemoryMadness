@@ -23,8 +23,8 @@ texture = ExtResource("1_kwmx6")
 expand_mode = 1
 
 [node name="Main" parent="." unique_id=601336783 instance=ExtResource("2_jlra2")]
-visible = false
 layout_mode = 1
 
 [node name="Game" parent="." unique_id=298099888 instance=ExtResource("3_r3sev")]
+visible = false
 layout_mode = 1

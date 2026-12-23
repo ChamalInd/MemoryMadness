@@ -3,12 +3,20 @@
 [ext_resource type="Texture2D" uid="uid://dyyo4405gtelv" path="res://assets/ui/level_select_frame_128.png" id="1_xqhyy"]
 [ext_resource type="Texture2D" uid="uid://b8n874uu1887m" path="res://assets/ui/level_select_frame_select_128.png" id="2_n57ys"]
 [ext_resource type="Texture2D" uid="uid://csyrgkk7bmaer" path="res://assets/ui/level_select_frame_hover_128.png" id="3_fmd27"]
+[ext_resource type="Script" uid="uid://cpal3xauapgyq" path="res://scenes/level_btn/level_button.gd" id="4_fmd27"]
 [ext_resource type="LabelSettings" uid="uid://denkq8hl36nkd" path="res://resources/label_white_48.tres" id="4_n57ys"]
+[ext_resource type="Script" uid="uid://b3prtmlf3yvu" path="res://classes/LevelSetting.gd" id="5_6k8hy"]
+
+[sub_resource type="Resource" id="Resource_6k8hy"]
+script = ExtResource("5_6k8hy")
+metadata/_custom_type_script = "uid://b3prtmlf3yvu"
 
 [node name="LevelButton" type="TextureButton" unique_id=1781860753]
 texture_normal = ExtResource("1_xqhyy")
 texture_pressed = ExtResource("2_n57ys")
 texture_hover = ExtResource("3_fmd27")
+script = ExtResource("4_fmd27")
+level_setting = SubResource("Resource_6k8hy")
 
 [node name="Label" type="Label" parent="." unique_id=59074093]
 layout_mode = 1

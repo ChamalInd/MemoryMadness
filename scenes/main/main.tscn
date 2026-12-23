@@ -3,6 +3,37 @@
 [ext_resource type="LabelSettings" uid="uid://11qdlomowq46" path="res://resources/label_green_96.tres" id="1_k2fmo"]
 [ext_resource type="PackedScene" uid="uid://ccd0hdv0cpxkp" path="res://scenes/level_btn/level_button.tscn" id="2_l3cfh"]
 [ext_resource type="PackedScene" uid="uid://jj3mpvi6j1ub" path="res://scenes/front_sprite/front_sprite.tscn" id="3_6q06x"]
+[ext_resource type="Script" uid="uid://b3prtmlf3yvu" path="res://classes/LevelSetting.gd" id="3_l3cfh"]
+
+[sub_resource type="Resource" id="Resource_7trm2"]
+script = ExtResource("3_l3cfh")
+rows = 3
+cols = 4
+metadata/_custom_type_script = "uid://b3prtmlf3yvu"
+
+[sub_resource type="Resource" id="Resource_mu0ur"]
+script = ExtResource("3_l3cfh")
+rows = 4
+cols = 4
+metadata/_custom_type_script = "uid://b3prtmlf3yvu"
+
+[sub_resource type="Resource" id="Resource_ggjcs"]
+script = ExtResource("3_l3cfh")
+rows = 4
+cols = 6
+metadata/_custom_type_script = "uid://b3prtmlf3yvu"
+
+[sub_resource type="Resource" id="Resource_iharc"]
+script = ExtResource("3_l3cfh")
+rows = 5
+cols = 6
+metadata/_custom_type_script = "uid://b3prtmlf3yvu"
+
+[sub_resource type="Resource" id="Resource_rjm5w"]
+script = ExtResource("3_l3cfh")
+rows = 6
+cols = 7
+metadata/_custom_type_script = "uid://b3prtmlf3yvu"
 
 [node name="Main" type="Control" unique_id=601336783]
 layout_mode = 3
@@ -56,18 +87,23 @@ layout_mode = 2
 
 [node name="LevelButton2" parent="VBoxContainer/HBoxLevels" unique_id=575677988 instance=ExtResource("2_l3cfh")]
 layout_mode = 2
+level_setting = SubResource("Resource_7trm2")
 
 [node name="LevelButton3" parent="VBoxContainer/HBoxLevels" unique_id=581306968 instance=ExtResource("2_l3cfh")]
 layout_mode = 2
+level_setting = SubResource("Resource_mu0ur")
 
 [node name="LevelButton4" parent="VBoxContainer/HBoxLevels" unique_id=485201310 instance=ExtResource("2_l3cfh")]
 layout_mode = 2
+level_setting = SubResource("Resource_ggjcs")
 
 [node name="LevelButton5" parent="VBoxContainer/HBoxLevels" unique_id=156119925 instance=ExtResource("2_l3cfh")]
 layout_mode = 2
+level_setting = SubResource("Resource_iharc")
 
 [node name="LevelButton6" parent="VBoxContainer/HBoxLevels" unique_id=90207552 instance=ExtResource("2_l3cfh")]
 layout_mode = 2
+level_setting = SubResource("Resource_rjm5w")
 
 [node name="Spacer3" type="Control" parent="VBoxContainer" unique_id=1564440849]
 layout_mode = 2
