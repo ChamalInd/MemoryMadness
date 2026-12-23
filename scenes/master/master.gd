@@ -5,9 +5,10 @@ extends Control
 
 
 func _ready() -> void:
-	show_game(false)
 	SignalHub.on_level_selected.connect(on_level_selected)
 	SignalHub.on_level_exit.connect(on_level_exit)
+	
+	on_level_exit()
 
 
 func on_level_selected(_level_selected: LevelSetting) -> void:

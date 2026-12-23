@@ -1,8 +1,13 @@
 [gd_scene format=3 uid="uid://jj3mpvi6j1ub"]
 
 [ext_resource type="Texture2D" uid="uid://u0n5gka46fvk" path="res://assets/glitch/bag_moving_box.png" id="1_h2t85"]
+[ext_resource type="Script" uid="uid://cx6d8rylpgj12" path="res://scenes/front_sprite/front_sprite.gd" id="2_3edog"]
 
 [node name="FrontSprite" type="TextureRect" unique_id=2007425715]
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = -31.0
+offset_top = -29.0
+offset_right = 33.0
+offset_bottom = 35.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
 texture = ExtResource("1_h2t85")
+script = ExtResource("2_3edog")
