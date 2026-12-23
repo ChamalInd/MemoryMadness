@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dhg5hikctmh0" path="res://assets/images/backgroundEmpty.png" id="1_kwmx6"]
 [ext_resource type="PackedScene" uid="uid://c4fyfnu4l4ki7" path="res://scenes/main/main.tscn" id="2_jlra2"]
+[ext_resource type="PackedScene" uid="uid://5rq82ik7i04h" path="res://scenes/game/game.tscn" id="3_r3sev"]
 
 [node name="Master" type="Control" unique_id=2098906690]
 layout_mode = 3
@@ -22,4 +23,8 @@ texture = ExtResource("1_kwmx6")
 expand_mode = 1
 
 [node name="Main" parent="." unique_id=601336783 instance=ExtResource("2_jlra2")]
+visible = false
+layout_mode = 1
+
+[node name="Game" parent="." unique_id=298099888 instance=ExtResource("3_r3sev")]
 layout_mode = 1

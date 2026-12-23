@@ -27,6 +27,7 @@ window/size/viewport_height=768
 window/size/window_width_override=2048
 window/size/window_height_override=1536
 window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
 
 [gui]
 
