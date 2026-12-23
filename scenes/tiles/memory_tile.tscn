@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://cjd3cxds88287"]
 
 [ext_resource type="Texture2D" uid="uid://uxopsjhnkjuk" path="res://assets/frames/hidden_frame_blank.png" id="1_fpddd"]
+[ext_resource type="Script" uid="uid://ch5fn6uis78wt" path="res://scenes/tiles/memory_tile.gd" id="2_coc28"]
 
 [node name="MemoryTile" type="TextureButton" unique_id=1400134739]
 offset_right = 40.0
 offset_bottom = 40.0
 texture_normal = ExtResource("1_fpddd")
+script = ExtResource("2_coc28")

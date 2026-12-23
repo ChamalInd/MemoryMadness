@@ -1,0 +1,2 @@
+class_name MemoryTile
+extends TextureButton

@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://5rq82ik7i04h"]
 
+[ext_resource type="Script" uid="uid://b6ukuqfnuv275" path="res://scenes/game/game.gd" id="1_5i0tg"]
 [ext_resource type="PackedScene" uid="uid://cjd3cxds88287" path="res://scenes/tiles/memory_tile.tscn" id="1_lfrn8"]
 [ext_resource type="LabelSettings" uid="uid://dwks2cb2bmbxb" path="res://resources/label_white_24.tres" id="2_5i0tg"]
 [ext_resource type="Texture2D" uid="uid://dk16kfwtqa4yi" path="res://assets/ui/blue_button00.png" id="3_bdhmt"]
@@ -13,6 +14,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_5i0tg")
+tile_scene = ExtResource("1_lfrn8")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1389151378]
 layout_mode = 1
@@ -30,54 +33,6 @@ size_flags_horizontal = 3
 layout_mode = 2
 size_flags_vertical = 4
 columns = 4
-
-[node name="MemoryTile" parent="HBoxContainer/TileGrid" unique_id=1400134739 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile2" parent="HBoxContainer/TileGrid" unique_id=1195190638 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile3" parent="HBoxContainer/TileGrid" unique_id=649947210 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile4" parent="HBoxContainer/TileGrid" unique_id=1562910316 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile5" parent="HBoxContainer/TileGrid" unique_id=1460875390 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile6" parent="HBoxContainer/TileGrid" unique_id=57140425 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile7" parent="HBoxContainer/TileGrid" unique_id=1319527991 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile8" parent="HBoxContainer/TileGrid" unique_id=472165767 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile9" parent="HBoxContainer/TileGrid" unique_id=560799116 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile10" parent="HBoxContainer/TileGrid" unique_id=1450843498 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile11" parent="HBoxContainer/TileGrid" unique_id=760831089 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile12" parent="HBoxContainer/TileGrid" unique_id=655710844 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile13" parent="HBoxContainer/TileGrid" unique_id=430639185 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile14" parent="HBoxContainer/TileGrid" unique_id=1791059786 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile15" parent="HBoxContainer/TileGrid" unique_id=1565869956 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
-
-[node name="MemoryTile16" parent="HBoxContainer/TileGrid" unique_id=898083277 instance=ExtResource("1_lfrn8")]
-layout_mode = 2
 
 [node name="Spacer2" type="Control" parent="HBoxContainer" unique_id=775808816]
 layout_mode = 2
@@ -155,3 +110,5 @@ vertical_alignment = 1
 [node name="Spacer3" type="Control" parent="HBoxContainer" unique_id=936722912]
 layout_mode = 2
 size_flags_horizontal = 3
+
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]
