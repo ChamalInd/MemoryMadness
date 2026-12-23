@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://c4fyfnu4l4ki7"]
+
+[ext_resource type="LabelSettings" uid="uid://11qdlomowq46" path="res://resources/label_green_96.tres" id="1_k2fmo"]
+[ext_resource type="PackedScene" uid="uid://ccd0hdv0cpxkp" path="res://scenes/level_btn/level_button.tscn" id="2_l3cfh"]
+[ext_resource type="PackedScene" uid="uid://jj3mpvi6j1ub" path="res://scenes/front_sprite/front_sprite.tscn" id="3_6q06x"]
+
+[node name="Main" type="Control" unique_id=601336783]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1548114954]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.3764706, 0.49411765, 1, 0.25490198)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1285004351]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="Spacer1" type="Control" parent="VBoxContainer" unique_id=1619439569]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=611806906]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "MEMORY MADNESS"
+label_settings = ExtResource("1_k2fmo")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Spacer2" type="Control" parent="VBoxContainer" unique_id=1658282865]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxLevels" type="HBoxContainer" parent="VBoxContainer" unique_id=1082248584]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 5
+
+[node name="LevelButton" parent="VBoxContainer/HBoxLevels" unique_id=1781860753 instance=ExtResource("2_l3cfh")]
+layout_mode = 2
+
+[node name="LevelButton2" parent="VBoxContainer/HBoxLevels" unique_id=575677988 instance=ExtResource("2_l3cfh")]
+layout_mode = 2
+
+[node name="LevelButton3" parent="VBoxContainer/HBoxLevels" unique_id=581306968 instance=ExtResource("2_l3cfh")]
+layout_mode = 2
+
+[node name="LevelButton4" parent="VBoxContainer/HBoxLevels" unique_id=485201310 instance=ExtResource("2_l3cfh")]
+layout_mode = 2
+
+[node name="LevelButton5" parent="VBoxContainer/HBoxLevels" unique_id=156119925 instance=ExtResource("2_l3cfh")]
+layout_mode = 2
+
+[node name="LevelButton6" parent="VBoxContainer/HBoxLevels" unique_id=90207552 instance=ExtResource("2_l3cfh")]
+layout_mode = 2
+
+[node name="Spacer3" type="Control" parent="VBoxContainer" unique_id=1564440849]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxSprites" type="HBoxContainer" parent="VBoxContainer" unique_id=351593591]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 70
+
+[node name="FrontSprite" parent="VBoxContainer/HBoxSprites" unique_id=2007425715 instance=ExtResource("3_6q06x")]
+layout_mode = 2
+
+[node name="FrontSprite2" parent="VBoxContainer/HBoxSprites" unique_id=416660238 instance=ExtResource("3_6q06x")]
+layout_mode = 2
+
+[node name="FrontSprite3" parent="VBoxContainer/HBoxSprites" unique_id=1645847890 instance=ExtResource("3_6q06x")]
+layout_mode = 2
+
+[node name="FrontSprite4" parent="VBoxContainer/HBoxSprites" unique_id=1343279918 instance=ExtResource("3_6q06x")]
+layout_mode = 2
+
+[node name="FrontSprite5" parent="VBoxContainer/HBoxSprites" unique_id=224044520 instance=ExtResource("3_6q06x")]
+layout_mode = 2
+
+[node name="Spacer4" type="Control" parent="VBoxContainer" unique_id=880311212]
+layout_mode = 2
+size_flags_vertical = 3

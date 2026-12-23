@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://jj3mpvi6j1ub"]
+
+[ext_resource type="Texture2D" uid="uid://u0n5gka46fvk" path="res://assets/glitch/bag_moving_box.png" id="1_h2t85"]
+
+[node name="FrontSprite" type="TextureRect" unique_id=2007425715]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_h2t85")
