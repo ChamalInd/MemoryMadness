@@ -20,4 +20,6 @@ func reveal(r: bool) -> void:
 
 
 func _on_pressed() -> void:
+	if !Scorer.selection_enabled: return
 	reveal(true)
+	SignalHub.emit_on_tile_selected(self)

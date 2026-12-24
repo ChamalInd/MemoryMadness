@@ -2,6 +2,8 @@ extends Node
 
 signal on_level_selected(level_setting: LevelSetting)
 signal on_level_exit
+signal on_tile_selected(tile: MemoryTile)
+
 
 
 func emit_on_level_selected(level_setting: LevelSetting) -> void:
@@ -10,3 +12,7 @@ func emit_on_level_selected(level_setting: LevelSetting) -> void:
 
 func emit_on_level_exit() -> void:
 	on_level_exit.emit()
+
+
+func emit_on_tile_selected(tile: MemoryTile) -> void:
+	on_tile_selected.emit(tile)
