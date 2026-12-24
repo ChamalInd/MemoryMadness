@@ -6,6 +6,7 @@ extends Control
 @onready var moves_label: Label = $HBoxContainer/VBoxContainer/HBoxContainer/MovesLabel
 @onready var pairs_label: Label = $HBoxContainer/VBoxContainer/HBoxContainer2/PairsLabel
 @onready var scorer: Scorer = $Scorer
+@onready var game_over_ui: PanelContainer = $MarginContainer/GameOverUI
 
 
 func _ready() -> void:
@@ -35,7 +36,7 @@ func on_pairs_made(pair_text: String) -> void:
 
 func on_move_made(moves: int) -> void:
 	moves_label.text = "%03d" % moves
-		
+
 
 func _on_exit_button_pressed() -> void:
 	for child in tile_grid.get_children():

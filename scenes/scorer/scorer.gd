@@ -35,6 +35,15 @@ func check_on_pairs() -> void:
 	pairs_made += 1
 	
 	SignalHub.emit_on_pairs_made(get_pair_string())
+	
+
+func check_game_over() -> void:
+	if pairs_made != target_pairs:
+		selection_enabled = true
+		return
+	
+	selection_enabled = false
+	SignalHub.emit_on_game_over(moves_made)
 
 	
 func process_pairs() -> void:
@@ -60,7 +69,7 @@ func _on_reveal_timer_timeout() -> void:
 		tile.reveal(false)
 		
 	selected_tiles.clear()
-	selection_enabled = true
+	check_game_over()
 
 
 func on_level_exit() -> void:

@@ -8,6 +8,7 @@
 [node name="MemoryTile" type="TextureButton" unique_id=1400134739]
 offset_right = 40.0
 offset_bottom = 40.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
 texture_normal = ExtResource("1_fpddd")
 script = ExtResource("2_coc28")
 

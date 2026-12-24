@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://ceu42wmi08uyy" path="res://assets/ui/green_button00.png" id="4_87uf6"]
 [ext_resource type="Texture2D" uid="uid://cfdyqoybqtnnr" path="res://assets/ui/grey_button00.png" id="5_2a8rs"]
 [ext_resource type="PackedScene" uid="uid://bg7l7h8e24g3n" path="res://scenes/scorer/scorer.tscn" id="7_bdhmt"]
+[ext_resource type="PackedScene" uid="uid://f1bqk3bvblp4" path="res://scenes/game_over/game_over_ui.tscn" id="8_87uf6"]
 
 [node name="Game" type="Control" unique_id=298099888]
 layout_mode = 3
@@ -113,5 +114,17 @@ layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="Scorer" parent="." unique_id=1036802653 instance=ExtResource("7_bdhmt")]
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1404046213]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+grow_horizontal = 2
+theme_override_constants/margin_top = 72
+
+[node name="GameOverUI" parent="MarginContainer" unique_id=892600063 instance=ExtResource("8_87uf6")]
+visible = false
+layout_mode = 2
 
 [connection signal="pressed" from="HBoxContainer/VBoxContainer/ExitButton" to="." method="_on_exit_button_pressed"]

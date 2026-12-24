@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://f1bqk3bvblp4"]
+
+[ext_resource type="Script" uid="uid://bnqe2tdugmlgv" path="res://scenes/game_over/game_over_ui.gd" id="1_6h5cq"]
+[ext_resource type="LabelSettings" uid="uid://11qdlomowq46" path="res://resources/label_green_96.tres" id="1_tmumm"]
+[ext_resource type="LabelSettings" uid="uid://dxn2tkhkox24a" path="res://resources/label_orange_32.tres" id="2_6h5cq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6tuui"]
+content_margin_left = 24.0
+content_margin_top = 24.0
+content_margin_right = 24.0
+content_margin_bottom = 24.0
+bg_color = Color(0.0627451, 0.0627451, 0.0627451, 0.50980395)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[node name="GameOverUI" type="PanelContainer" unique_id=892600063]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_6tuui")
+script = ExtResource("1_6h5cq")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=828241364]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=2073483394]
+layout_mode = 2
+text = "YOU WIN"
+label_settings = ExtResource("1_tmumm")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=1218075040]
+layout_mode = 2
+text = "something something"
+label_settings = ExtResource("2_6h5cq")
+horizontal_alignment = 1
+vertical_alignment = 1
