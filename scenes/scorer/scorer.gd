@@ -4,6 +4,8 @@ extends Node
 static var selection_enabled: bool = true
 
 var selected_tiles: Array[MemoryTile]
+var pairs_made: int = 0
+var total_pairs: int = 99
 
 @onready var reveal_timer: Timer = $RevealTimer
 
@@ -11,13 +13,34 @@ var selected_tiles: Array[MemoryTile]
 func _ready() -> void:
 	SignalHub.on_tile_selected.connect(on_tile_selected)
 	SignalHub.on_level_exit.connect(on_level_exit)
+	clear_new_game()
 	
+
+func clear_new_game() -> void:
+	selection_enabled = true
+	selected_tiles.clear()
+	pairs_made = 0
+
+
+func get_pair_string() -> String:
+	return "%d / %d" % [pairs_made, total_pairs]
+	
+
+func check_on_pairs() -> void:
+	if !selected_tiles[0].matches_other_tiles(selected_tiles[1]): return
+	selected_tiles[0].kill_on_pair()
+	selected_tiles[1].kill_on_pair()
+	pairs_made += 1
+	
+	SignalHub.emit_on_pairs_made(get_pair_string())
+
 	
 func process_pairs() -> void:
 	if selected_tiles.size() != 2: return
 	
 	selection_enabled = false
 	reveal_timer.start()
+	check_on_pairs()
 	
 	
 func on_tile_selected(tile: MemoryTile):
@@ -38,5 +61,4 @@ func _on_reveal_timer_timeout() -> void:
 
 func on_level_exit() -> void:
 	reveal_timer.stop()
-	selected_tiles.clear()
-	selection_enabled = true
+	clear_new_game()
