@@ -9,6 +9,7 @@ var moves_made: int = 0
 var target_pairs: int = 0
 
 @onready var reveal_timer: Timer = $RevealTimer
+@onready var pair_sound: AudioStreamPlayer2D = $PairSound
 
 
 func _ready() -> void:
@@ -34,6 +35,7 @@ func check_on_pairs() -> void:
 	selected_tiles[1].kill_on_pair()
 	pairs_made += 1
 	
+	pair_sound.play()
 	SignalHub.emit_on_pairs_made(get_pair_string())
 	
 

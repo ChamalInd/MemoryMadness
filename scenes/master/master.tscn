@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://xs58eq7e3tua" path="res://scenes/master/master.gd" id="1_qik5l"]
 [ext_resource type="PackedScene" uid="uid://c4fyfnu4l4ki7" path="res://scenes/main/main.tscn" id="2_jlra2"]
 [ext_resource type="PackedScene" uid="uid://5rq82ik7i04h" path="res://scenes/game/game.tscn" id="3_r3sev"]
+[ext_resource type="PackedScene" uid="uid://c57dsjtl2p5qw" path="res://scenes/sound_controller/sound_controller.tscn" id="5_xl4qa"]
 
 [node name="Master" type="Control" unique_id=2098906690]
 layout_mode = 3
@@ -29,3 +30,5 @@ layout_mode = 1
 
 [node name="Game" parent="." unique_id=298099888 instance=ExtResource("3_r3sev")]
 layout_mode = 1
+
+[node name="SoundController" parent="." unique_id=2043825120 instance=ExtResource("5_xl4qa")]
