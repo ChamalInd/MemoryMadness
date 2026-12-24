@@ -3,6 +3,7 @@ extends Control
 @export var tile_scene: PackedScene
 
 @onready var tile_grid: GridContainer = $HBoxContainer/TileGrid
+@onready var moves_label: Label = $HBoxContainer/VBoxContainer/HBoxContainer/MovesLabel
 @onready var pairs_label: Label = $HBoxContainer/VBoxContainer/HBoxContainer2/PairsLabel
 @onready var scorer: Scorer = $Scorer
 
@@ -10,6 +11,7 @@ extends Control
 func _ready() -> void:
 	SignalHub.on_level_selected.connect(on_level_selected)
 	SignalHub.on_pairs_made.connect(on_pairs_made)
+	SignalHub.on_move_made.connect(on_move_made)
 
 
 func on_level_selected(level_selected: LevelSetting) -> void:
@@ -18,7 +20,8 @@ func on_level_selected(level_selected: LevelSetting) -> void:
 	var tile_frame: Texture2D = ImageManager.get_random_frame_image()
 	
 	tile_grid.columns = level_selected.cols
-	pairs_label.text = "0 / 99"
+	pairs_label.text = "0 / %d" % level_selected.total_pairs
+	scorer.clear_new_game(level_selected.total_pairs)
 	
 	for i in range(level_selected.total_tiles):
 		var new_tile: MemoryTile = tile_scene.instantiate()
@@ -28,6 +31,10 @@ func on_level_selected(level_selected: LevelSetting) -> void:
 
 func on_pairs_made(pair_text: String) -> void:
 	pairs_label.text = pair_text
+
+
+func on_move_made(moves: int) -> void:
+	moves_label.text = "%03d" % moves
 		
 
 func _on_exit_button_pressed() -> void:

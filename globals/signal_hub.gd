@@ -4,6 +4,7 @@ signal on_level_selected(level_setting: LevelSetting)
 signal on_level_exit
 signal on_tile_selected(tile: MemoryTile)
 signal on_pairs_made(pair_text: String)
+signal on_move_made(moves: int)
 
 
 func emit_on_level_selected(level_setting: LevelSetting) -> void:
@@ -20,3 +21,7 @@ func emit_on_tile_selected(tile: MemoryTile) -> void:
 
 func emit_on_pairs_made(pair_text: String) -> void:
 	on_pairs_made.emit(pair_text)
+	
+
+func emit_on_move_made(moves: int) -> void:
+	on_move_made.emit(moves)
